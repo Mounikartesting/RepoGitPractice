@@ -1,10 +1,1 @@
- Volume in drive C has no label.
- Volume Serial Number is B828-6440
-
- Directory of C:\Users\LENOVO\Desktop\MySampleGitProject
-
-11/22/2025  08:02 PM    <DIR>          .
-11/22/2025  08:02 PM    <DIR>          ..
-11/22/2025  08:02 PM                 0 test1.txt
-               1 File(s)              0 bytes
-               2 Dir(s)  63,059,046,400 bytes free
+ABCDEFG
